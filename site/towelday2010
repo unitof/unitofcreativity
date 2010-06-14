@@ -1,0 +1,40 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<!--I always forget the HTML comment tag, so I put this here for easy reference.-->
+
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta name="Keywords" content="Jacob Ford, porfolio, Unit of Creativity">
+	<meta name="Description" content="What if creativity could be measured? Welcome to the portfolio of Jacob Ford.">
+	<title>Unit of Creativity</title>
+	<!-- <script type="text/javascript" src="snowstorm.js"></script> -->
+</head>
+<body style="background:#000000">
+	<div align="center">
+	<br><br>
+	<!--Happy Towel Day, hoopy froods!-->
+	<a href="http://www.towelday.org">
+	<img border="0" src="./images/logos/holidays/towelday.png" alt="Oh frabjous Towel Day">
+	</a>
+	</div>
+	<br><br>
+	<div align="center">
+		<font color="#808080" size="7" face="Times">
+			unit<font color="#00ff00">of</font>creativity</font>
+		<br><font color="#2d3b8f" face="Arial" size="5">
+			the portfolio of jacob ford</font>
+		<p><font color="#736aff" face="Times" size="6">
+			coming<font color="#f88017">soon</font></font>
+		<br><br><a href="mailto:jacob@unitofcreativity.com">
+			<img border="0" src="./images/mail.png" alt="Email Jacob" title="Email Jacob"></a></p>
+	</div>
+	<!--
+	<div align="center">
+	<font color="#808080" size="6" face="Times">deals<font color="#00ff22">of</font>creativity</font>
+	<script src="http://rmncdn.com/web-widget/web-widget.js?tag=technology&count=5&fg=999999&bg=212121&id=30541" type="text/javascript"></script><a href="http://www.retailmenot.com/coupons/technology" id="rmn-widget-30541-link1">technology coupons</a> powered by <a href="http://www.retailmenot.com/" id="rmn-widget-30541-link2">RetailMeNot.com</a>
+	-->
+<?php include("includes/gacode.php"); ?>
+</body>
+
+</html>
