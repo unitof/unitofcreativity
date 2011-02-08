@@ -1,0 +1,156 @@
+body {
+	padding: 10px 10px;
+	text-align: center;
+}
+
+body#directory {
+	padding: 50px 10px 10px;
+}
+
+img {
+	border-style: none;
+}
+
+div {
+	border: none;
+	margin: 25px auto;
+	padding: 0px;
+}
+
+a {
+	color: #343434;
+	text-decoration: none;
+	-webkit-transition: color .25s ease;
+	transition: color .25s ease;
+}
+
+a:hover {
+	color: #000000;
+}
+
+h1 {
+	font-family: 'Droid Sans';
+	font-size: 56px;
+	font-style: normal;
+	color: #3D8BFF;
+	text-align: center;
+	text-shadow: 0px 0px 1px #0066FF;
+}
+
+h2 {
+	font-family: 'Droid Sans';
+	font-size: 40px;
+	font-style: normal;
+	color: #3D8BFF;
+	text-align: center;
+	text-shadow: 0px 0px 1px #0066FF;
+}
+
+
+h3 {
+	font-family: 'Droid Sans';
+	font-size: 32px;
+	font-style: normal;
+	color: #3D8BFF;
+	text-align: center;
+	text-shadow: 0px 0px 1px #0066FF;
+}
+
+.photographytitle {
+	color: #333333;
+	text-shadow: 0px 0px 5px #DDDDDD;
+	text-transform: lowercase;
+}
+
+.writingtitle {
+	color: #C9FF29;
+	text-shadow: 0px 0px 5px #DDDDDD;
+	text-transform: lowercase;
+}
+
+/* Infobox */
+
+div.infobox {
+	background-color: #000000;
+	border: none;
+	max-width: 625px;
+	padding: 24px;
+	margin: 20px auto;
+	text-align: left;
+	box-shadow: 0px 0px 10px #000000;
+	-moz-box-shadow: 0px 0px 10px #000000;
+	-webkit-box-shadow: 0px 0px 10px #000000;
+	border-radius: 10px;
+	-moz-border-radius: 10px;
+}
+
+table, td, th {
+	margin: auto;
+	vertical-align: top;
+}
+
+p.attribute {
+	font-family: 'Droid Sans';
+	text-transform: lowercase;
+	font-size: 18px;
+	color: #FF6600;
+	text-align: right;
+	margin: 0px;
+}
+
+p.property {
+	font-family: 'Droid Sans';
+	font-size: 18px;
+	color: #3DB1FF;
+	text-align: left;
+	margin: 0px;
+}
+
+/* Navigation */
+
+div.navigation {
+	width: 64px
+}
+
+div.navigation img {
+	-webkit-transition: all 1s ease;
+}
+
+div.navigation img.original {
+	position: absolute;
+}
+
+img.original, div.navigation:hover img.mouseover {
+	opacity: 1;
+}
+
+div.navigation:hover img.original, img.mouseover {
+	opacity: 0;
+}
+
+/* Import Fonts */
+
+@font-face {
+	font-family: 'Droid Sans';
+	font-style: normal;
+	font-weight: normal;
+	src: local('Droid Sans'), local('DroidSans'), url('http://themes.googleusercontent.com/font?kit=rS9BT6-asrfjpkcV3DXf__esZW2xOQ-xsNqO47m55DA') format('truetype');
+}
+
+@font-face {
+  font-family: 'Reenie Beanie';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Reenie Beanie'), local('ReenieBeanie'), url('http://themes.googleusercontent.com/font?kit=ljpKc6CdXusL1cnGUSamXybsRidxnYrfzLNRqJkHfFo') format('truetype');
+}
+
+/* iPhone */
+
+@media screen and (max-device-width: 480px){
+	@font-face {
+		font-family: 'Droid Sans';
+		font-style: normal;
+		font-weight: normal;
+		src: local('Helvetica');
+	}
+}

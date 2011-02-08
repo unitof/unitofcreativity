@@ -1,0 +1,2 @@
+User-Agent: *Allow: /
+Disallow: /webdisk/Disallow: /cgi-bin/Disallow: /seecrit/Disallow: /beta/Disallow: /sandbox/Disallow: /includes/Disallow: /googlebc8012b7bce52b13.htmlDisallow: /betasignup.html
