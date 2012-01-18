@@ -1,0 +1,23 @@
+h1.logosubtitlesopa {
+	text-transform: lowercase;
+	font-family: 'Helvetica', 'Arial', sans-serif;
+	font-weight: normal;
+	font-size: 28px;
+	color: #2d2d2d;
+	text-shadow: 0px 0px 1px #111111;
+	margin: 0px;
+	padding: 0px;
+}
+
+.redaccent {
+	color: #ff0000;
+	text-shadow: 0px 0px 2px #ff0000;
+}
+
+a#bad {
+	color: #000000;
+}
+
+a#bad:hover {
+	color: #FF0000;
+}
