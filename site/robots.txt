@@ -1,0 +1,9 @@
+User-Agent: *
+#
+Disallow: /webdisk/
+Disallow: /cgi-bin/
+Disallow: /seecrit/
+Disallow: /beta/
+Disallow: /sandbox/
+Disallow: /includes/
+Disallow: /staging/
