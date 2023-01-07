@@ -1,0 +1,18 @@
+
+RewriteEngine on
+
+# Redirect basically everything to http://unitofcreativity.com
+RewriteCond %{HTTP_HOST} ^unitof\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.unitof\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.unitofcreativity\.com$
+RewriteCond %{REQUEST_URI} !^/[0-9]+\..+\.cpaneldcv$
+RewriteCond %{REQUEST_URI} !^/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteCond %{REQUEST_URI} !^/\.well-known/pki-validation/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteRule ^(.*)$ "http\:\/\/unitofcreativity\.com\/$1" [R=301,L]
+RewriteCond %{HTTP_HOST} ^leapyearproject\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.leapyearproject\.com$
+RewriteCond %{REQUEST_URI} !^/[0-9]+\..+\.cpaneldcv$
+RewriteCond %{REQUEST_URI} !^/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteCond %{REQUEST_URI} !^/\.well-known/pki-validation/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteRule ^donate$ "https\:\/\/lyproject\.cloverdonations\.com\/2016\/" [R=301,L]
+
