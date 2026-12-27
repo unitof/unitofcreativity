@@ -1,0 +1,58 @@
+body {
+	background: #8C66FF;
+}
+
+div#writingtiles {
+	width: 50%
+}
+
+#writingtiles > a {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	background-color: #FFFFFF;
+	border: 1px solid black;
+	box-shadow: 0px 0px 15px #000000;
+	-moz-box-shadow: 0px 0px 15px #000000;
+	-webkit-box-shadow: 0px 0px 15px #000000;
+	
+	text-align: center;
+	font-family: 'Reenie Beanie', 'Arial';
+	font-size: 56px;
+	font-style: normal;
+	color: #3D8BFF;
+	text-shadow: 0px 0px 1px #0066FF;
+	
+	-webkit-transition: all .3s ease;
+}
+
+#writingtiles > a:hover {
+	background-color: #000000;
+}
+
+div.essay, div.references {
+	margin: 20px auto;
+	padding: 64px;
+	background-color: #FFFFFF;
+	border: 1px solid black;
+	max-width: 8.5in;
+	box-shadow: 0px 0px 15px #000000;
+	-moz-box-shadow: 0px 0px 15px #000000;
+	-webkit-box-shadow: 0px 0px 15px #000000;
+	
+	text-align: left;
+	font-family: 'Arial', sans-serif;
+	font-size: 16px;
+}
+
+div.essay a.ref {
+  color: #777777;
+  font-size: .5em;
+  vertical-align: super;
+}
+
+div.essay a.ref:hover {
+  color: #3D8BFF;
+  font-size: .5em;
+  vertical-align: super;
+}
